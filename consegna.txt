@@ -1,0 +1,15 @@
+TROVATE IL PACKAGE ESEMPIO CON L'ESEMPIO DI IERI
+
+runnare query che trovate in query.txt
+importare libreria db.jar
+riempire la classe Patient
+Scrivere 1 main per ogni esercizio(il primo con l'inizio ve lo regalo io
+LA LETTURA DA DB DEVE ESSERE SEMPRE E SOLO "SELECT * FROM patients", tutti i calcoli devono essere in java
+FARE IN MODO CHE STAMPI SOLO QUELLO CHE VIENE RICHIESTO
+SE FINITE PROVATE VOI A FARE ALTRE CONSEGNE CHE AVETE RISOLTO IN SQL-PRACTICE
+
+1)Show first name, last name, and gender of patients whose gender is 'M'
+2)Show first name and last name of patients that weight within the range of 100 to 120 (inclusive)
+3)Show the total number of patients
+4)Write a query to find the first_name, last name and birth date of patients who has height greater than 160 and weight greater than 70
+5)Show first name of patients that start with the letter 'C'
